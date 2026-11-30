@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5a1530">
+<title>Bhavya &amp; Ayushi · Wedding Invitation</title>
+<meta name="description" content="Bhavya &amp; Ayushi · 26 &amp; 28 January 2027 · Ahmedabad &amp; Gandhinagar. Tap to open the invitation.">
+<meta property="og:title" content="Bhavya &amp; Ayushi · Wedding Invitation">
+<meta property="og:description" content="Garba Night 26 Jan · Wedding 28 Jan 2027. Tap to open the invitation.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%90%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Noto+Serif+Gujarati:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/heart.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ ENVELOPE INTRO ============ -->
+<div class="envelope" id="envelope">
+  <div class="env" id="env">
+    <div class="env-text" id="envText">
+      <small>You are invited</small>
+      <b>Bhavya &amp; Ayushi</b>
+    </div>
+    <div class="env-box" id="envBox">
+      <div class="env-back"></div>
+      <div class="env-card" id="envCard">
+        <span class="ec-small">॥ શ્રી ગણેશાય નમઃ ॥</span>
+        <b>Bhavya<br>&amp; Ayushi</b>
+        <span class="ec-date">26 · 28 January 2027</span>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap" id="envFlap"></div>
+      <div class="env-flowers" id="envFlowers" aria-hidden="true"></div>
+      <button class="seal" id="seal" type="button" aria-label="Open the invitation"><span>B<i>&amp;</i>A</span></button>
+    </div>
+    <em class="env-tap" id="envTap">Tap the seal to open</em>
+  </div>
+</div>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<button class="music" id="music" type="button" aria-label="Play music" aria-pressed="false">
+  <span class="eq"><i></i><i></i><i></i><i></i></span>
+  <svg class="note" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5a2.5 2.5 0 1 1-2-2.45V5l11-2v11.5a2.5 2.5 0 1 1-2-2.45V6.4L9 7.8z"/></svg>
+</button>
+<nav class="dots" id="dots" aria-label="Sections"></nav>
+
+<main id="main">
+
+  <!-- 1. COVER -->
+  <section class="panel cover blush" id="cover" data-label="Home">
+    <div class="fl fl-tl" data-flower="tl"></div>
+    <div class="fl fl-br" data-flower="br"></div>
+    <div class="cover-inner">
+      <p class="caps c-eyebrow">We are getting married</p>
+      <div class="arch-photo" id="coverPhoto">
+        <div class="arch-clip"><img src="assets/img/heart.webp" alt="Bhavya and Ayushi" width="900" height="1122"></div>
+        <svg class="arch-line" viewBox="0 0 220 290" aria-hidden="true"><path pathLength="1" d="M6 284V110C6 50 52 6 110 6s104 44 104 104v174z"/><path pathLength="1" d="M14 276V112C14 58 57 14 110 14s96 44 96 98v164z"/></svg>
+      </div>
+      <h1 class="script names-big"><span class="split">Bhavya</span><span class="amp">&amp;</span><span class="split">Ayushi</span></h1>
+      <div class="date-strip">
+        <span class="ds-num">26</span><span class="ds-bar"></span><span class="ds-num">28</span>
+      </div>
+      <p class="caps ds-month">January 2027</p>
+    </div>
+    <div class="scroll-cue"><span>Scroll</span><i></i></div>
+  </section>
+
+  <!-- 2. GANESH / INVITATION -->
+  <section class="panel ivory invite" id="invite" data-label="Invitation">
+    <div class="mandala" aria-hidden="true"></div>
+    <div class="fl fl-tr" data-flower="tr"></div>
+    <div class="fl fl-bl" data-flower="bl"></div>
+    <div class="inner">
+      <svg class="kalash draw" viewBox="0 0 120 120" aria-hidden="true">
+        <path d="M60 18c-9 0-15 7-15 14 0 4 2 7 4 9h22c2-2 4-5 4-9 0-7-6-14-15-14z"/>
+        <path d="M45 41c-10 1-24 6-30 0 4 9 15 13 26 10M75 41c10 1 24 6 30 0-4 9-15 13-26 10M50 41c-6-7-17-10-24-6 7 2 12 7 16 12M70 41c6-7 17-10 24-6-7 2-12 7-16 12"/>
+        <path d="M44 50h32M40 56c-14 8-20 22-16 36 3 12 18 20 36 20s33-8 36-20c4-14-2-28-16-36z"/>
+        <path d="M30 78h60M28 86h64M52 66l8-6 8 6-8 6zM46 112h28"/>
+        <circle cx="60" cy="96" r="3"/>
+      </svg>
+      <p class="guj g-mantra">॥ શ્રી ગણેશાય નમઃ ॥</p>
+      <p class="caps sm-eyebrow">Shree Ganeshay Namah</p>
+      <p class="lead">With the blessings of Lord Ganesha<br>and our elders, we joyfully invite you<br>to celebrate the wedding of</p>
+      <div class="person">
+        <h2 class="script pname">Bhavya</h2>
+        <p class="parents">S/o Smt. Urvashiben &amp; Shri Pareshkumar Patel</p>
+      </div>
+      <p class="with script">with</p>
+      <div class="person">
+        <h2 class="script pname">Ayushi</h2>
+        <p class="parents">D/o Smt. Komalben &amp; Shri Dineshbhai Patel</p>
+      </div>
+      <div class="rule"><span></span><svg viewBox="0 0 24 24"><path d="M12 2c1.5 3.5 4 5.5 8 6-4 1-6.5 3-8 7-1.5-4-4-6-8-7 4-.5 6.5-2.5 8-6z"/></svg><span></span></div>
+      <p class="venue-sm">Kesavamrut Party Plot, Near Compass Kitchen Restaurant, S.P. Ring Road, Ahmedabad</p>
+      <p class="caps when-sm"><b>26</b> &amp; <b>28</b> January 2027</p>
+    </div>
+  </section>
+
+  <!-- 3. COUNTDOWN -->
+  <section class="panel wine count" id="count" data-label="Countdown">
+    <div class="mandala rev" aria-hidden="true"></div>
+    <div class="inner">
+      <p class="caps gold-eyebrow">Counting down to forever</p>
+      <div class="polaroid" id="countPhoto">
+        <img src="assets/img/portrait.webp" alt="Bhavya and Ayushi" width="842" height="1400" loading="lazy">
+      </div>
+      <div class="clock" role="timer" aria-label="Time until the wedding">
+        <div><b id="cd-d">00</b><small>Days</small></div>
+        <div><b id="cd-h">00</b><small>Hours</small></div>
+        <div><b id="cd-m">00</b><small>Minutes</small></div>
+        <div><b id="cd-s">00</b><small>Seconds</small></div>
+      </div>
+      <p class="count-note">until we say “I do” · 28 January 2027</p>
+    </div>
+  </section>
+
+  <!-- 4. GARBA NIGHT -->
+  <section class="panel night garba" id="garba" data-label="Garba Night">
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <div class="moon" aria-hidden="true"></div>
+    <div class="inner">
+      <p class="script night-tag">Night full of stars</p>
+      <h2 class="caps ev-title split">Garba Night</h2>
+      <div class="garba-art" aria-hidden="true">
+        <svg class="dandiya d-left" viewBox="0 0 20 160"><rect x="7" y="0" width="6" height="160" rx="3"/><g class="dband"><rect x="5" y="14" width="10" height="7" rx="2"/><rect x="5" y="70" width="10" height="7" rx="2"/><rect x="5" y="130" width="10" height="7" rx="2"/></g></svg>
+        <svg class="garbo" viewBox="0 0 140 150">
+          <defs><radialGradient id="gFlame"><stop offset="0" stop-color="#fff6c8"/><stop offset=".5" stop-color="#ffc24a"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient></defs>
+          <circle class="glow" cx="70" cy="22" r="26" fill="url(#gFlame)"/>
+          <path class="flame" d="M70 6c6 9 8 14 8 18a8 8 0 0 1-16 0c0-4 2-9 8-18z" fill="#ffb02e"/>
+          <path d="M60 34h20l-2 8H62z" fill="#e7b75a"/>
+          <path d="M62 42C34 48 18 70 20 94c2 28 24 46 50 46s48-18 50-46c2-24-14-46-42-52z" fill="#b5462b"/>
+          <path d="M26 80h88M22 98h96M30 118h80" stroke="#f0c46a" stroke-width="2.5" fill="none"/>
+          <g class="holes" fill="#ffd36a"><circle cx="40" cy="89" r="3"/><circle cx="56" cy="89" r="3"/><circle cx="70" cy="89" r="3"/><circle cx="84" cy="89" r="3"/><circle cx="100" cy="89" r="3"/><circle cx="48" cy="108" r="3"/><circle cx="62" cy="108" r="3"/><circle cx="78" cy="108" r="3"/><circle cx="92" cy="108" r="3"/><circle cx="70" cy="66" r="3"/><circle cx="54" cy="68" r="3"/><circle cx="86" cy="68" r="3"/></g>
+        </svg>
+        <svg class="dandiya d-right" viewBox="0 0 20 160"><rect x="7" y="0" width="6" height="160" rx="3"/><g class="dband"><rect x="5" y="14" width="10" height="7" rx="2"/><rect x="5" y="70" width="10" height="7" rx="2"/><rect x="5" y="130" width="10" height="7" rx="2"/></g></svg>
+      </div>
+      <p class="ev-sub">Join us in the evening for a Garba Night</p>
+      <p class="script ev-couple">Bhavya &amp; Ayushi</p>
+      <div class="info-card glass">
+        <div class="ic-row"><span class="ic-k">Date</span><span class="ic-v">26th January 2027</span></div>
+        <div class="ic-row"><span class="ic-k">Time</span><span class="ic-v">7:00 PM onwards</span></div>
+        <div class="ic-row"><span class="ic-k">Venue</span><span class="ic-v">Kesavamrut Party Plot, Near Compass Kitchen Restaurant, S.P. Ring Road, Ahmedabad</span></div>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kesavamrut+Party+Plot+S.P.+Ring+Road+Ahmedabad">View on Map</a>
+    </div>
+  </section>
+
+  <!-- 5. LUNCH -->
+  <section class="panel peach lunch" id="lunch" data-label="Lunch">
+    <div class="fl fl-tl" data-flower="tl"></div>
+    <div class="fl fl-br" data-flower="br"></div>
+    <div class="inner">
+      <svg class="lunch-icon draw" viewBox="0 0 120 80" aria-hidden="true">
+        <path d="M14 62h92M20 62c0-24 18-40 40-40s40 16 40 40"/>
+        <path d="M60 22v-6M54 16h12"/>
+        <path class="steam" d="M44 12c-4-4 4-6 0-10M60 8c-4-4 4-6 0-8M76 12c-4-4 4-6 0-10"/>
+        <path d="M10 70h100"/>
+      </svg>
+      <h2 class="script ev-script split">Lunch</h2>
+      <p class="lunch-lead">Step into an afternoon of elegance,<br>laughter &amp; togetherness.</p>
+      <p class="lunch-lead2">Celebrate love, friendship and new beginnings with us.</p>
+      <div class="info-card soft">
+        <div class="ic-row"><span class="ic-k">Date</span><span class="ic-v">28th January 2027</span></div>
+        <div class="ic-row"><span class="ic-k">Time</span><span class="ic-v">10:30 AM onwards</span></div>
+        <div class="ic-row"><span class="ic-k">Venue</span><span class="ic-v">Kesavamrut Party Plot, Near Compass Kitchen Restaurant, S.P. Ring Road, Ahmedabad</span></div>
+      </div>
+      <p class="indulge">Indulge in a lavish spread of gourmet delicacies,<br>refreshing drinks &amp; sweet conversations.</p>
+      <a class="btn btn-rose" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kesavamrut+Party+Plot+S.P.+Ring+Road+Ahmedabad">View on Map</a>
+    </div>
+  </section>
+
+  <!-- 6. VARGODA -->
+  <section class="panel saffron vargoda" id="vargoda" data-label="Vargoda">
+    <div class="bunting" id="bunting" aria-hidden="true"></div>
+    <div class="inner">
+      <p class="caps sm-eyebrow dark">Wedding</p>
+      <h2 class="script ev-script split">Vargoda</h2>
+      <svg class="dhol" viewBox="0 0 160 100" aria-hidden="true">
+        <g class="dhol-body">
+          <ellipse cx="30" cy="50" rx="16" ry="34" fill="#f6e3b4" stroke="#7a2a12" stroke-width="3"/>
+          <path d="M30 16h100v68H30z" fill="#b8321f"/>
+          <path d="M30 16l20 34-20 34M50 16l20 34-20 34M70 16l20 34-20 34M90 16l20 34-20 34M110 16l20 34-20 34" stroke="#f3c463" stroke-width="2" fill="none"/>
+          <ellipse cx="130" cy="50" rx="16" ry="34" fill="#f6e3b4" stroke="#7a2a12" stroke-width="3"/>
+        </g>
+        <g class="notes" fill="#7a2a12"><path class="n1" d="M8 20v-14l10-3v12a3 3 0 1 1-2-2.8V7.5L10 9v13a3 3 0 1 1-2-2z"/><path class="n2" d="M146 14v-10l8-2v9a2.5 2.5 0 1 1-1.6-2.3V5l-4.8 1.3v10a2.5 2.5 0 1 1-1.6-2.3z"/></g>
+      </svg>
+      <p class="v-lead">You are cordially invited to celebrate<br>the auspicious Vargoda ceremony of</p>
+      <p class="script v-name">Bhavya</p>
+      <p class="v-sub">Join us as we kick off the wedding celebrations<br>with joy, music and blessings!</p>
+      <div class="info-card warm">
+        <div class="ic-row"><span class="ic-k">Date</span><span class="ic-v">28th January 2027</span></div>
+        <div class="ic-row"><span class="ic-k">Time</span><span class="ic-v">3:00 PM onwards</span></div>
+        <div class="ic-row"><span class="ic-k">Starting</span><span class="ic-v">30, Aishwarya 3, Near H.B. Kapadia School, T.P. 44, Chandkheda, Ahmedabad, Gujarat 382424</span></div>
+      </div>
+      <p class="v-foot">Your presence will make this special day<br>even more memorable for our family.</p>
+      <a class="btn btn-wine" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Aishwarya+3+Near+H.B.+Kapadia+School+Chandkheda+Ahmedabad+382424">View on Map</a>
+    </div>
+  </section>
+
+  <!-- 7. WEDDING -->
+  <section class="panel royal wedding" id="wedding" data-label="Wedding">
+    <div class="mandala" aria-hidden="true"></div>
+    <div class="garlands" id="garlands" aria-hidden="true"></div>
+    <div class="inner">
+      <p class="caps gold-eyebrow">The Shaahi</p>
+      <h2 class="script ev-script gold split">Wedding</h2>
+      <p class="w-lead">With the blessings of the Almighty,<br>we warmly invite you to the<br>Shaahi Wedding Ceremony of</p>
+      <div class="w-couple">
+        <div><p class="script w-name">Bhavya</p><p class="w-par">S/o Smt. Urvashiben &amp; Shri Pareshkumar Patel</p></div>
+        <p class="w-with">with</p>
+        <div><p class="script w-name">Ayushi</p><p class="w-par">D/o Smt. Komalben &amp; Shri Dineshbhai Patel</p></div>
+      </div>
+      <div class="w-date">
+        <span class="caps">Thursday</span><strong>28</strong><span class="caps">January</span>
+      </div>
+      <p class="caps w-time">2027 · 7:00 PM</p>
+      <p class="w-venue"><b>Kanam Party Plot</b>Near Reliance Circle, Kudasan, Gandhinagar</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kanam+Party+Plot+Kudasan+Gandhinagar">View on Map</a>
+    </div>
+  </section>
+
+  <!-- 8. CLOSING -->
+  <section class="panel closing" id="closing" data-label="With love">
+    <div class="close-pic"><img src="assets/img/courtyard.webp" alt="Bhavya and Ayushi" width="900" height="1350" loading="lazy"></div>
+    <div class="inner close-words">
+      <p class="guj close-guj">આપની હાજરી અને આશીર્વાદ<br>એ જ અમારી સૌથી મોટી ભેટ છે.</p>
+      <p class="close-en">Your presence and blessings are<br>the greatest gift to us.</p>
+      <div class="rule light"><span></span><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><span></span></div>
+      <p class="caps gold-eyebrow">With love</p>
+      <p class="script close-sig">Bhavya &amp; Ayushi</p>
+      <p class="caps close-fam">With the blessings of both families</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- To use your own song: put the mp3 at assets/music/song.mp3 and set data-src="assets/music/song.mp3" -->
+<audio id="song" preload="none" loop data-src=""></audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
