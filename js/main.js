@@ -306,7 +306,7 @@
     }
     function on() {
       playing = true;
-      if (src && (fileOk || audio.readyState >= 2)) {
+      if (src) {
         useFile = true;
         var p = audio.play();
         if (p && p.catch) p.catch(function () { useFile = false; synthOn(); });
